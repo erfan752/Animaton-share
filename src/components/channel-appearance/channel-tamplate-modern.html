@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#000000">
+
+    <title>رنگ ها و اعمال کردن</title>
+    <link rel="icon" type="icon" href="../../../public/favicon.ico">
+    <link rel="stylesheet" href="css/channel-tamplate-modern.css">
+    <link rel="stylesheet" href="../../../public/scroll-bar.css">
+
+    <style>
+    </style>
+</head>
+
+<body>
+    <!-- head -->
+    <header>
+        <img src="../../../public/images/logo/logo-no-bg.png" alt="logo" width="80px">
+        <h1>Animaton share</h1>
+        <div style="display: flex;align-items: center;">
+            <h3>طراحی کانال :</h3>
+            <button id="draw-chanel-btn">طراحی</button>
+            <!-- draw dashboard -->
+            <aside id="draw-chanel-dashboard">
+                <ul style="list-style: none;padding: 0;">
+                    <li>
+                        <nav class="setting">
+                            <label style="display: inline-block;" for="color">رنگ پس ضمینه چیدمان: </label>
+                            <input type="color" id="color"
+                                style="background-color: rgba(0, 0, 0, 0);border: 0;padding: 0;" value="#3f3f3f">
+                        </nav>
+                    </li>
+
+
+                    <li>
+                        <nav class="setting">
+                            <label>رنگ پس ضمینه دکمه دنبال کردن : </label>
+                            <input type="color" id="background-fallow-btn-input"
+                                style="background-color: rgba(0, 0, 0, 0);border: 0;" value="#ffffff">
+                        </nav>
+                    </li>
+                    <li>
+                        <nav class="setting">
+                            <label>متن روی دکمه دنبال کردن : </label>
+                            <input type="text" id="textFallowBtn-input" style="width: 60px;" value="دنبال کردن">
+                        </nav>
+                    </li>
+                    <li>
+                        <nav class="setting">
+                            <label>رنگ دکمه اعلان ها : </label>
+                            <input type="color" id="background-notif-btn-input"
+                                style="background-color: rgba(0, 0, 0, 0);border: 0;padding: 0;" value="#00a2ff">
+                        </nav>
+                    </li>
+
+
+                    <li>
+                        <nav class="setting">
+                            <label>بخش ها بدون خطوط دور کادر : </label>
+                            <input type="checkbox" id="noneBorder">
+                        </nav>
+                    </li>
+                    <li>
+                        <nav class="setting">
+                            <label>رنگ خطوط دور کادر : </label>
+                            <input type="color" id="color-border" value="#ffffff"
+                                style="background-color: rgba(0, 0, 0, 0);border: 0;padding: 0;">
+                        </nav>
+                    </li>
+                    <li>
+                        <nav class="setting">
+                            <label>ضخامت خطوط دور کادر ها : </label>
+                            <input type="number" min="1" max="10" value="3" id="width-border"
+                                style="width: 30px;border-radius: 5px;border: none;">
+                        </nav>
+                    </li>
+                    <li>
+                        <nav class="setting">
+                            <label>میزان گرد شدن بخش ها : </label>
+                            <input type="number" min="1" max="10" id="number" value="10"
+                                style="width: 30px;border-radius: 5px;border: none;">
+                        </nav>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </header>
+    <section style="margin-top: 67px;">
+        <div style="text-align: center;">
+            <section>
+                <nav id="img-header">
+                    <img>
+                    <input type="file" style="margin-top: 92px;" class="input-imgs">
+                </nav>
+                <nav>
+                    <img id="img-chanele">
+                    <input type="file" style="position: absolute;margin-right: -85px;margin-top: 30px;"
+                        class="input-imgs">
+                </nav>
+            </section>
+            <section role="document">
+                <div id="discription">
+                    <div id="card"
+                        style="border-radius: 5px;padding: 5px;display: flex;flex-direction: column;gap: 7px;">
+                        <h2 id="title-chanel" title="برای جزییات کانال کلیک کن">Animaton share</h2>
+                        <p id="suscribes">53 مشترک</p>
+                        <div id="btns"> <button></button><button></button>
+                            <button id="notif">🔔</button>
+                            <button id="fallow-btn">دنبال کردن</button>
+
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div id="flex-pacge">
+                <button class="flex-pacge-btn"
+                    style="background: none;background-color: #006eff;">اصلی</button>
+                <button class="flex-pacge-btn">اورجینال</button>
+            </div>
+            <article role="menu" style="text-align: center;">
+                <div id="playList">
+                    <div class="title-part">
+                        ▶
+                        <p style="display: inline-block;padding: 3px;">لیست پخش</p>
+                    </div>
+                    <div id="playList-imgs">
+                        <P class="not-items">مواردی موجود نیست.</P>
+                    </div>
+                </div>
+            </article>
+            <section role="news">
+                <div id="newsPage">
+                    <h3 class="title-part">صفحه اخبار</h3>
+                    <div id="newsPage-items">
+                        <p class="not-items">مواردی موجودی نیست.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <div style="display: flex;justify-content: center;flex-direction: column;align-items: center;">
+        <button
+            style="margin-top:20px;width: 200px;color: #ffffff;background-color: #0e83b9;border: none;padding: 5px;border-radius: 5px;margin-bottom: 5px;">اعمال
+            و ایجاد کانال</button>
+        <p style="color: brown;margin-bottom: 10px;background-color: black;padding: 5px;">توجه: درنظر داشته باشید هر فرد
+            فقط یه بار
+            در سال میتواند در کانال خود تغیراتی اعمال کند و برای چندین بار در یه سال امکان پذیر نیست.</p>
+    </div>
+    <script src="js/creatChanel-model-js.js"></script>
+</body>
+
+</html>
